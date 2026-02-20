@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vovoco - Legal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #4DD0E1 0%, #1A237E 50%, #7B1FA2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            max-width: 500px;
+            width: 100%;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .logo {
+            font-size: 40px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #4DD0E1, #7B1FA2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .link-group {
+            display: flex;
+            gap: 8px;
+        }
+        .link-group a {
+            flex: 1;
+            display: block;
+            padding: 14px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+        }
+        .link-group a.primary {
+            background: linear-gradient(135deg, #4DD0E1, #7B1FA2);
+            color: white;
+        }
+        .link-group a.secondary {
+            background: #f0f0f0;
+            color: #555;
+        }
+        .link-group a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .section-label {
+            font-size: 12px;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            margin-top: 8px;
+        }
+        .footer {
+            margin-top: 32px;
+            color: #666;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="logo">Vovoco</div>
+            <p class="subtitle">AI-Powered Language Learning</p>
+
+            <div class="links">
+                <p class="section-label">개인정보 처리방침 / Privacy Policy</p>
+                <div class="link-group">
+                    <a href="privacy.html" class="primary">한국어</a>
+                    <a href="privacy-en.html" class="secondary">English</a>
+                </div>
+
+                <p class="section-label">이용약관 / Terms of Service</p>
+                <div class="link-group">
+                    <a href="terms.html" class="primary">한국어</a>
+                    <a href="terms-en.html" class="secondary">English</a>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Vovoco. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
